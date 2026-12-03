@@ -1,82 +1,78 @@
 // Written by scripts/hf-stats.mjs before each build. Do not edit by hand.
 export const hf = {
-  "synced": "2026-12-02",
+  "synced": "2026-12-03",
   "models": 46,
-  "downloads": 108453,
-  "likes": 79,
-  "followers": 19,
+  "downloads": 112286,
+  "likes": 76,
+  "followers": 20,
   "repos": {
-    "DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-StrixHalo-GGUF": 27290,
-    "Hy4-flash-ROCmFPX": 9521,
+    "DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-StrixHalo-GGUF": 27888,
+    "Hy4-flash-ROCmFPX": 9577,
     "Pika-H3-Flex-ROCmFPX": 7603,
-    "LTX-2.5-22B-dev-uncensored-ROCmFPX": 5006,
-    "MiniMax-M3.1-Flash-StrixHalo-GGUF": 4478,
-    "Maya2-Native-GGUF": 3750,
-    "DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-ROCmFPX": 3160,
-    "DaisyRose-27B-ROCmFPX": 2408,
-    "Qwen3.8-27B-Uncensored-ROCmFPX": 2347,
-    "Inkling-2-Mini-Uncensored-ROCmFPX": 2020,
-    "Arete-27B-Uncensored-ROCmFPX": 2003,
-    "Sage-A1.5-ROCmFPX": 1997,
-    "SenseNova-Loop-9B-ROCmFPX": 1919,
-    "Drama-3-ROCmFPX-GGUF": 1917,
-    "Inkling-2-Small-StrixHalo-GGUF": 1913,
-    "flint-ROCmFPX": 1887,
-    "NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-ROCmFPX": 1791,
-    "Ternary-Bonsai-2.5-27B-Uncensored-ROCmFPX": 1663,
-    "Clover-35B-A3B-Preview-ROCmFPX": 1647,
-    "Groot-19B-A3B-261023-ROCmFPX": 1631,
-    "MiniCPM-V-4.7-35B-A3B-ROCmFPX": 1533,
-    "LFM3-VL-2B-ROCmFPX": 1476,
-    "NVIDIA-Nemotron-3.5-Bolt-E4B-ROCmFPX": 1472,
-    "Kolibri-1.1-ROCmFPX": 1431,
-    "humanizer-12b-ROCmFPX": 1431,
-    "Nanbeige4.3-33B-ROCmFPX": 1368,
-    "mammoth-1-ROCmFPX": 1274,
-    "elephant-1-ROCmFPX": 1158,
-    "Carbon-X-ROCmFPX": 1152,
-    "LFM3-1.7B-Base-ROCmFPX": 1144,
-    "LFM3-1.7B-ROCmFPX": 1139,
-    "Haru-4B-ROCmFPX": 1128,
-    "GLM-5.3-Flash-Uncensored-StrixHalo-GGUF": 1113,
-    "Audio8-TTS-Realistic-0.6b-ROCmFPX": 1082,
-    "Alpie-Seed-9B-ROCmFPX": 815,
-    "Nex-N2.6-StrixHalo-GGUF": 784,
-    "Spark-X2.6-4B-ROCmFPX": 667,
-    "Ornith-1.5-122B-ROCmFPX": 636,
-    "Raon-1-nano-ROCmFPX": 521,
-    "flux-3-image-klein-ROCmFPX": 470,
+    "LTX-2.5-22B-dev-uncensored-ROCmFPX": 5106,
+    "MiniMax-M3.1-Flash-StrixHalo-GGUF": 4502,
+    "Maya2-Native-GGUF": 3903,
+    "DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-ROCmFPX": 3229,
+    "DaisyRose-27B-ROCmFPX": 2455,
+    "Qwen3.8-27B-Uncensored-ROCmFPX": 2422,
+    "Inkling-2-Small-StrixHalo-GGUF": 2280,
+    "Inkling-2-Mini-Uncensored-ROCmFPX": 2144,
+    "Arete-27B-Uncensored-ROCmFPX": 2053,
+    "Drama-3-ROCmFPX-GGUF": 2051,
+    "Sage-A1.5-ROCmFPX": 2049,
+    "SenseNova-Loop-9B-ROCmFPX": 1948,
+    "flint-ROCmFPX": 1923,
+    "NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-ROCmFPX": 1842,
+    "Ternary-Bonsai-2.5-27B-Uncensored-ROCmFPX": 1808,
+    "Clover-35B-A3B-Preview-ROCmFPX": 1686,
+    "Groot-19B-A3B-261023-ROCmFPX": 1680,
+    "MiniCPM-V-4.7-35B-A3B-ROCmFPX": 1621,
+    "NVIDIA-Nemotron-3.5-Bolt-E4B-ROCmFPX": 1542,
+    "LFM3-VL-2B-ROCmFPX": 1517,
+    "Kolibri-1.1-ROCmFPX": 1474,
+    "humanizer-12b-ROCmFPX": 1470,
+    "Nanbeige4.3-33B-ROCmFPX": 1413,
+    "mammoth-1-ROCmFPX": 1344,
+    "elephant-1-ROCmFPX": 1214,
+    "LFM3-1.7B-Base-ROCmFPX": 1207,
+    "Carbon-X-ROCmFPX": 1193,
+    "LFM3-1.7B-ROCmFPX": 1167,
+    "Haru-4B-ROCmFPX": 1156,
+    "GLM-5.3-Flash-Uncensored-StrixHalo-GGUF": 1134,
+    "Audio8-TTS-Realistic-0.6b-ROCmFPX": 1116,
+    "Alpie-Seed-9B-ROCmFPX": 838,
+    "Unlimited-SVG-ROCmFPX": 811,
+    "Nex-N2.6-StrixHalo-GGUF": 804,
+    "Spark-X2.6-4B-ROCmFPX": 687,
+    "Ornith-1.5-122B-ROCmFPX": 679,
+    "Raon-1-nano-ROCmFPX": 544,
+    "flux-3-image-klein-ROCmFPX": 493,
     "Ripple-65B-abliterated-ROCmFPX": 374,
-    "MOSS-Image-SFT-ROCmFPX": 334,
+    "MOSS-Image-SFT-ROCmFPX": 339,
     "Phonon-2-XDNA2": 0,
     "Underdog-Bark-3.0-XDNA2": 0,
-    "Qwen4-Flash-Next-ROCmFPX": 0,
-    "Unlimited-SVG-ROCmFPX": 0
+    "Qwen4-Flash-Next-ROCmFPX": 0
   },
   "info": {
     "LTX-2.5-22B-dev-uncensored-ROCmFPX": {
       "tag": "text-to-video",
       "created": "2026-10-20"
     },
+    "Drama-3-ROCmFPX-GGUF": {
+      "tag": "text-to-speech",
+      "created": "2026-10-19"
+    },
     "Kolibri-1.1-ROCmFPX": {
       "tag": "text-generation",
       "created": "2026-10-23"
-    },
-    "Inkling-2-Small-StrixHalo-GGUF": {
-      "tag": "text-generation",
-      "created": "2026-11-15"
-    },
-    "Inkling-2-Mini-Uncensored-ROCmFPX": {
-      "tag": "text-generation",
-      "created": "2026-11-21"
     },
     "DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-StrixHalo-GGUF": {
       "tag": "text-generation",
       "created": "2026-10-27"
     },
-    "Ternary-Bonsai-2.5-27B-Uncensored-ROCmFPX": {
-      "tag": "image-text-to-text",
-      "created": "2026-11-25"
+    "Inkling-2-Mini-Uncensored-ROCmFPX": {
+      "tag": "text-generation",
+      "created": "2026-11-21"
     },
     "flux-3-image-klein-ROCmFPX": {
       "tag": "text-to-image",
@@ -84,10 +80,6 @@ export const hf = {
     },
     "MiniCPM-V-4.7-35B-A3B-ROCmFPX": {
       "tag": "text-generation",
-      "created": "2026-10-19"
-    },
-    "Drama-3-ROCmFPX-GGUF": {
-      "tag": "text-to-speech",
       "created": "2026-10-19"
     },
     "Phonon-2-XDNA2": {
@@ -218,6 +210,10 @@ export const hf = {
       "tag": "text-generation",
       "created": "2026-11-12"
     },
+    "Inkling-2-Small-StrixHalo-GGUF": {
+      "tag": "text-generation",
+      "created": "2026-11-15"
+    },
     "SenseNova-Loop-9B-ROCmFPX": {
       "tag": "image-text-to-text",
       "created": "2026-11-18"
@@ -233,6 +229,10 @@ export const hf = {
     "DaisyRose-27B-ROCmFPX": {
       "tag": "image-text-to-text",
       "created": "2026-11-21"
+    },
+    "Ternary-Bonsai-2.5-27B-Uncensored-ROCmFPX": {
+      "tag": "image-text-to-text",
+      "created": "2026-11-25"
     },
     "Unlimited-SVG-ROCmFPX": {
       "tag": "image-text-to-text",
