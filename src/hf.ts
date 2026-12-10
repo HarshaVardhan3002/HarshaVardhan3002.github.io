@@ -1,9 +1,9 @@
 // Written by scripts/hf-stats.mjs before each build. Do not edit by hand.
 export const hf = {
-  "synced": "2026-12-09",
-  "models": 52,
+  "synced": "2026-12-10",
+  "models": 53,
   "downloads": 164347,
-  "likes": 83,
+  "likes": 86,
   "followers": 22,
   "repos": {
     "DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-StrixHalo-GGUF": 29907,
@@ -53,6 +53,7 @@ export const hf = {
     "MOSS-Image-SFT-ROCmFPX": 448,
     "Ripple-65B-abliterated-ROCmFPX": 396,
     "medgemma-2-E4B-it-ROCmFPX": 13,
+    "Ergo-pruned-StrixSpark-v1": 0,
     "Phonon-2-XDNA2": 0,
     "Underdog-Bark-3.0-XDNA2": 0,
     "Qwen4-Flash-Next-ROCmFPX": 0,
@@ -64,6 +65,10 @@ export const hf = {
       "tag": "text-generation",
       "created": "2026-12-06"
     },
+    "Kolibri-1.1-ROCmFPX": {
+      "tag": "text-generation",
+      "created": "2026-10-23"
+    },
     "Maya2-Native-GGUF": {
       "tag": "text-to-speech",
       "created": "2026-10-27"
@@ -72,13 +77,21 @@ export const hf = {
       "tag": "text-generation",
       "created": "2026-11-20"
     },
-    "Qwen4-35B-A3B-Uncensored-ROCmFPX": {
-      "tag": "image-text-to-text",
-      "created": "2026-12-04"
+    "Ergo-pruned-StrixSpark-v1": {
+      "tag": "text-generation",
+      "created": "2026-12-10"
     },
     "LTX-2.5-22B-dev-uncensored-ROCmFPX": {
       "tag": "text-to-video",
       "created": "2026-10-20"
+    },
+    "Inkling-2-Mini-Uncensored-ROCmFPX": {
+      "tag": "text-generation",
+      "created": "2026-11-21"
+    },
+    "Qwen4-35B-A3B-Uncensored-ROCmFPX": {
+      "tag": "image-text-to-text",
+      "created": "2026-12-04"
     },
     "flux-3-image-klein-ROCmFPX": {
       "tag": "text-to-image",
@@ -129,10 +142,6 @@ export const hf = {
       "created": "2026-10-23"
     },
     "Carbon-X-ROCmFPX": {
-      "tag": "text-generation",
-      "created": "2026-10-23"
-    },
-    "Kolibri-1.1-ROCmFPX": {
       "tag": "text-generation",
       "created": "2026-10-23"
     },
@@ -236,10 +245,6 @@ export const hf = {
       "tag": "audio-to-audio",
       "created": "2026-11-18"
     },
-    "Inkling-2-Mini-Uncensored-ROCmFPX": {
-      "tag": "text-generation",
-      "created": "2026-11-21"
-    },
     "DaisyRose-27B-ROCmFPX": {
       "tag": "image-text-to-text",
       "created": "2026-11-21"
@@ -265,7 +270,7 @@ export const hf = {
       "created": "2026-12-05"
     },
     "cellgemma-e4b-ROCmFPX": {
-      "tag": "",
+      "tag": "text-generation",
       "created": "2026-12-08"
     }
   }
