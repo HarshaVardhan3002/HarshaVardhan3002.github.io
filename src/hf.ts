@@ -1,6 +1,6 @@
 // Written by scripts/hf-stats.mjs before each build. Do not edit by hand.
 export const hf = {
-  "synced": "2026-12-11",
+  "synced": "2026-12-12",
   "models": 53,
   "downloads": 172641,
   "likes": 87,
@@ -73,10 +73,6 @@ export const hf = {
       "tag": "text-generation",
       "created": "2026-10-23"
     },
-    "Maya2-Native-GGUF": {
-      "tag": "text-to-speech",
-      "created": "2026-10-27"
-    },
     "Ergo-pruned-StrixSpark-v1": {
       "tag": "text-generation",
       "created": "2026-12-10"
@@ -84,10 +80,6 @@ export const hf = {
     "Inkling-2-Mini-Uncensored-ROCmFPX": {
       "tag": "text-generation",
       "created": "2026-11-21"
-    },
-    "Qwen4-35B-A3B-Uncensored-ROCmFPX": {
-      "tag": "image-text-to-text",
-      "created": "2026-12-04"
     },
     "MiniCPM-V-4.7-35B-A3B-ROCmFPX": {
       "tag": "text-generation",
@@ -159,6 +151,10 @@ export const hf = {
     },
     "DeepSeek-V4.1-Flash-1017-Uncensored-GSQ-RCO-StrixHalo-GGUF": {
       "tag": "text-generation",
+      "created": "2026-10-27"
+    },
+    "Maya2-Native-GGUF": {
+      "tag": "text-to-speech",
       "created": "2026-10-27"
     },
     "MiniMax-M3.1-Flash-StrixHalo-GGUF": {
@@ -256,6 +252,10 @@ export const hf = {
     "Unlimited-SVG-ROCmFPX": {
       "tag": "image-text-to-text",
       "created": "2026-12-01"
+    },
+    "Qwen4-35B-A3B-Uncensored-ROCmFPX": {
+      "tag": "image-text-to-text",
+      "created": "2026-12-04"
     },
     "flint-v1.1-ROCmFPX": {
       "tag": "text-generation",
